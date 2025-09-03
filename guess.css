@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(48, 47, 47);
+    color: white;
+    text-align: center;
+    margin-top: 10%;
+}
+
+#guessfield{
+    margin-top: 10px;
+    padding: 10px 50px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+#sub{
+    margin-top: 10px;
+    padding: 10px 40px;
+    font-size: 25px;
+    border-radius: 20px;
+    border: none;
+    background-color: black;
+    color: white;
+}
+
+
+#lab{
+    font-size: 50px;
+}
